@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Standardele naționale de evaluare – exemple pentru învățământul primar</title>
+<style>
+:root{--ink:#202a2b;--muted:#657170;--cream:#f7f4ed;--paper:#fffefa;--terra:#b9684e;--sage:#82988a;--blue:#718c9c;--line:#e4dfd4;--gold:#d5ae63}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#e9e7e0;color:var(--ink);font:16px/1.55 Inter,system-ui,-apple-system,Segoe UI,sans-serif}
+.deck{max-width:1180px;margin:0 auto;padding:24px 24px 90px}.slide{display:none;min-height:calc(100vh - 48px);background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:clamp(28px,5vw,68px);box-shadow:0 12px 40px #24302a12;position:relative;overflow:hidden}.slide.active{display:block;animation:enter .35s ease}@keyframes enter{from{opacity:.3;transform:translateY(8px)}to{opacity:1;transform:none}}
+.kicker{color:var(--terra);font-weight:750;letter-spacing:.13em;text-transform:uppercase;font-size:.76rem}.eyebrow{color:var(--muted);font-size:.9rem}.slide h1{font-size:clamp(2.2rem,5vw,4.4rem);line-height:1.04;letter-spacing:-.045em;max-width:850px;margin:.45em 0}.slide h2{font-size:clamp(1.7rem,3.3vw,2.7rem);line-height:1.1;letter-spacing:-.03em;margin:.35em 0 .65em}.slide h3{font-size:1.18rem;margin:.2em 0 .45em}.lead{font-size:1.18rem;color:#4f5c59;max-width:800px}.muted{color:var(--muted)}.accent{color:var(--terra)}.rule{height:5px;width:74px;background:var(--terra);border-radius:9px;margin:24px 0}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin:24px 0}.grid.three{grid-template-columns:repeat(3,minmax(0,1fr))}.card{background:var(--cream);border:1px solid var(--line);border-radius:16px;padding:20px}.card.sage{background:#edf2ed}.card.blue{background:#edf2f5}.card.terra{background:#f8eee9}.card p:last-child{margin-bottom:0}.big-number{font-size:2.1rem;font-weight:800;color:var(--terra);line-height:1}.pill{display:inline-block;padding:5px 10px;border-radius:99px;background:#eee8dc;color:#5d5a50;font-size:.78rem;font-weight:700;margin:3px 4px 3px 0}
+ul,ol{padding-left:1.25em}li{margin:.35em 0}.callout{border-left:4px solid var(--gold);padding:13px 18px;background:#fbf6e9;border-radius:0 12px 12px 0;margin:20px 0}.mathline{font-size:clamp(1.2rem,2vw,1.7rem);font-weight:750;letter-spacing:.01em;text-align:center;padding:18px;background:#edf2f5;border-radius:14px;margin:12px 0}
+table{width:100%;border-collapse:collapse;margin:18px 0;font-size:.94rem}th,td{text-align:left;vertical-align:top;padding:12px;border-bottom:1px solid var(--line)}th{background:#f1eee6;color:#4b5753;font-size:.83rem;text-transform:uppercase;letter-spacing:.04em}tr:last-child td{border-bottom:0}
+.level{font-weight:750;white-space:nowrap}.level.base{color:#8d6540}.level.mid{color:#557b69}.level.high{color:#53758c}
+.task{background:#fff;border:1px dashed #c9c1b2;border-radius:14px;padding:20px;margin:18px 0}.task strong{color:#3f514c}
+.answer{display:none;margin-top:12px;padding:14px 16px;background:#edf2ed;border-radius:12px}.answer.show{display:block}.btn{border:0;border-radius:999px;padding:11px 17px;background:var(--ink);color:white;font-weight:700;cursor:pointer;margin:6px 6px 6px 0}.btn.secondary{background:#e9e5db;color:var(--ink)}.btn.terra{background:var(--terra)}.btn:hover{filter:brightness(1.08)}.option{display:block;width:100%;text-align:left;background:#fff;border:1px solid var(--line);border-radius:12px;padding:13px 15px;margin:8px 0;cursor:pointer;color:var(--ink);font:inherit}.option:hover{border-color:var(--terra)}.option.correct{background:#e8f1e9;border-color:#78977f}.option.wrong{background:#f8eae5;border-color:#c77b62}.feedback{font-weight:700;margin-top:10px;min-height:1.5em}
+.nav{position:fixed;bottom:0;left:0;right:0;background:#fffefaed;backdrop-filter:blur(12px);border-top:1px solid var(--line);padding:12px 20px;display:flex;align-items:center;justify-content:center;gap:12px;z-index:5}.nav button{border:1px solid var(--line);background:white;border-radius:999px;padding:9px 15px;font-weight:700;cursor:pointer}.nav button.primary{background:var(--ink);color:white;border-color:var(--ink)}.progress{width:min(28vw,240px);height:6px;background:#e7e2d8;border-radius:99px;overflow:hidden}.progress span{display:block;height:100%;background:var(--terra);width:0;transition:width .25s}.count{font-variant-numeric:tabular-nums;color:var(--muted);font-size:.9rem;min-width:55px;text-align:center}
+.footer{position:absolute;bottom:22px;right:28px;color:#a49c8d;font-size:.75rem}.visual{display:flex;gap:8px;align-items:end;height:120px;margin:16px 0}.bar{flex:1;background:var(--sage);border-radius:8px 8px 2px 2px;position:relative;min-width:25px}.bar:nth-child(2){background:var(--blue)}.bar:nth-child(3){background:var(--terra)}.bar span{position:absolute;bottom:-27px;left:0;right:0;text-align:center;font-size:.78rem;color:var(--muted)}
+.checklist{list-style:none;padding:0}.checklist li{padding-left:30px;position:relative;margin:10px 0}.checklist li:before{content:"✓";position:absolute;left:0;color:var(--sage);font-weight:900}
+@media(max-width:720px){.deck{padding:10px 10px 82px}.slide{min-height:calc(100vh - 100px);padding:26px 20px 58px;border-radius:16px}.grid,.grid.three{grid-template-columns:1fr}.nav{gap:6px;padding:9px 5px}.nav button{padding:8px 11px}.progress{width:18vw}.slide h1{font-size:2.45rem}table{font-size:.82rem}th,td{padding:8px 6px}}
+@media print{body{background:white}.deck{padding:0;max-width:none}.slide{display:block!important;page-break-after:always;min-height:0;border:0;box-shadow:none;border-radius:0}.nav{display:none}.footer{display:none}}
+</style>
+</head>
+<body>
+<main class="deck">
+<section class="slide active">
+<div class="kicker">STANDARDELE NAȚIONALE DE EVALUARE PENTRU ÎNVĂȚĂMÂNTUL PRIMAR</div>
+<h1>De la cerință la <span class="accent">dovada învățării</span></h1>
+<p class="lead">Patru exemple de sarcini, patru moduri de a observa performanța și un set de instrumente pentru calibrarea evaluării.</p>
+<div class="rule"></div>
+<div class="grid">
+<div class="card terra"><div class="big-number">01</div><h3>Matematică</h3><p>Problema bibliotecii: înțelegere, calcul, reprezentare și transfer.</p></div>
+<div class="card sage"><div class="big-number">02</div><h3>Limba și literatura română</h3><p>Ortograme: alegere corectă, justificare și revizuire în context.</p></div>
+<div class="card blue"><div class="big-number">03</div><h3>Limba și literatura română</h3><p>Compunere: planificare, coerență, dezvoltare și corectitudine.</p></div>
+<div class="card"><div class="big-number">04</div><h3>Comunicare în limba română</h3><p>Trasarea literei mici de mână „m”: de la analiza sunetului și schema grafică la scriere.</p></div>
+</div>
+<p class="eyebrow">Folosiți săgețile sau butoanele de navigare. Unele slide-uri includ răspunsuri și mini-teste.</p>
+<div class="footer">LRF · Material de lucru</div>
+</section>
+
+<section class="slide">
+<div class="kicker">Repere de lucru</div><h2>Ce urmărim când evaluăm?</h2>
+<p class="lead">Nu ne oprim la răspunsul final. Căutăm dovezi despre ceea ce elevul înțelege, cum gândește și cât de autonom poate lucra.</p>
+<div class="grid">
+<div class="card"><h3>De la sarcină la dovadă</h3><ol><li>Ce competență sau rezultat de învățare vizăm?</li><li>Ce acțiune concretă îi cerem elevului?</li><li>Ce produs sau comportament observabil ne arată nivelul?</li><li>Ce sprijin a fost necesar?</li></ol></div>
+<div class="card sage"><h3>În analiza răspunsului</h3><ul><li>Corectitudinea rezultatului.</li><li>Strategia și raționamentul.</li><li>Folosirea reprezentărilor.</li><li>Explicarea și transferul.</li><li>Autonomia și verificarea.</li></ul></div>
+</div>
+<div class="callout"><strong>Important:</strong> nivelurile din exemplele următoare sunt repere didactice ilustrative. Încadrarea oficială se face prin raportare la descriptorul exact din standardul aplicabil clasei și disciplinei.</div>
+</section>
+
+<section class="slide">
+<div class="kicker">01 · Matematică</div><h2>Problema bibliotecii</h2>
+<p class="lead">Clasa a III-a · Înmulțire, adunare și scădere în contexte familiare.</p>
+<div class="task">
+<p><strong>Cerință pentru elevi</strong></p>
+<p>În biblioteca școlii au fost așezate <strong>4 cutii cu câte 18 cărți</strong> fiecare. Dintre toate cărțile, <strong>23 sunt povești</strong>, iar restul sunt cărți despre animale.</p>
+<ol><li>Câte cărți sunt în total?</li><li>Câte cărți despre animale sunt?</li><li>Reprezintă, printr-un desen, o schemă sau un exercițiu, cum ai aflat. Explică pașii.</li><li>Dacă biblioteca mai primește încă 2 cutii identice, câte cărți vor fi în total?</li></ol>
+</div>
+<div class="grid three">
+<div class="card"><div class="big-number">4 × 18</div><p>Numărul cărților din primele cutii.</p></div>
+<div class="card"><div class="big-number">− 23</div><p>Separăm cărțile de povești.</p></div>
+<div class="card"><div class="big-number">+ 2 × 18</div><p>Transfer: încă două cutii identice.</p></div>
+</div>
+</section>
+
+<section class="slide">
+<div class="kicker">Matematică · Rezolvare</div><h2>Care este traseul corect?</h2>
+<div class="mathline">4 × 18 = 72 de cărți</div>
+<div class="mathline">72 − 23 = 49 de cărți despre animale</div>
+<div class="mathline">6 × 18 = 108 de cărți după primirea celor două cutii</div>
+<div class="callout"><strong>Răspunsuri:</strong> 72 de cărți în total; 49 de cărți despre animale; 108 cărți după primirea celor două cutii.</div>
+<h3>Ce poate face elevul vizibil?</h3>
+<ul class="checklist"><li>Identifică datele și relațiile dintre ele.</li><li>Alege operația potrivită, nu doar execută un calcul sugerat.</li><li>Reprezintă situația prin desen, schemă sau expresie numerică.</li><li>Explică de ce scade 23 și de ce înmulțește 6 cu 18 în ultima cerință.</li></ul>
+</section>
+
+<section class="slide">
+<div class="kicker">Matematică · Interpretarea performanței</div><h2>Trei profiluri de răspuns</h2>
+<table>
+<thead><tr><th>Nivel ilustrativ</th><th>Ce observăm în lucrare</th><th>Ce ne spune despre învățare</th></tr></thead>
+<tbody>
+<tr><td class="level base">De bază</td><td>Cu sprijin, identifică datele și efectuează unele calcule. Poate afla 4 × 18, dar se încurcă la aflarea restului sau nu explică relația dintre numere.</td><td>Are nevoie de consolidarea înțelegerii situației și a legăturii dintre operații.</td></tr>
+<tr><td class="level mid">Consolidat</td><td>Rezolvă corect primele două cerințe, folosește o schemă sau un calcul potrivit și oferă o explicație simplă. Poate avea nevoie de timp pentru transfer.</td><td>Aplică în mod adecvat procedurile în situații familiare.</td></tr>
+<tr><td class="level high">Avansat</td><td>Rezolvă corect toate cerințele, justifică strategia, verifică rezultatele și transferă relația la cele două cutii suplimentare.</td><td>Înțelege structura problemei și poate generaliza strategia.</td></tr>
+</tbody></table>
+<div class="callout">Nu atribuim nivelul doar după numărul de răspunsuri corecte. Analizăm complexitatea sarcinii, calitatea raționamentului, autonomia și descriptorul vizat.</div>
+</section>
+
+<section class="slide">
+<div class="kicker">Matematică · Întrebări de diagnostic</div><h2>Ce întrebăm elevul?</h2>
+<div class="grid">
+<div class="card"><h3>Pentru înțelegere</h3><ul><li>Ce reprezintă numărul 18?</li><li>De ce înmulțim 4 cu 18?</li><li>Ce înseamnă „restul” în această problemă?</li></ul></div>
+<div class="card blue"><h3>Pentru strategie</h3><ul><li>Ai putea rezolva și printr-o schemă?</li><li>Cum verifici că 49 este un răspuns plauzibil?</li><li>Ce se schimbă dacă mai apar două cutii?</li></ul></div>
+</div>
+<h3>Grilă scurtă de observare</h3>
+<table><tr><th>Indicator observat</th><th>Da</th><th>Parțial</th><th>Încă nu</th></tr>
+<tr><td>Identifică datele relevante</td><td>□</td><td>□</td><td>□</td></tr><tr><td>Alege operațiile potrivite</td><td>□</td><td>□</td><td>□</td></tr><tr><td>Explică relația dintre pași</td><td>□</td><td>□</td><td>□</td></tr><tr><td>Verifică și transferă strategia</td><td>□</td><td>□</td><td>□</td></tr></table>
+<h3>Feedback formativ – exemple</h3>
+<div class="grid">
+<div class="card sage"><strong>Când calculele sunt corecte, dar explicația lipsește</strong><p>„Ai găsit corect numărul cărților. Acum arată-mi printr-o schemă de ce ai scăzut 23.”</p></div>
+<div class="card"><strong>Când elevul confundă totalul cu restul</strong><p>„Ai aflat câte cărți sunt în toate cutiile. Recitește întrebarea: ce parte dintre ele este formată din cărți despre animale?”</p></div>
+<div class="card blue"><strong>Când rezolvă corect și autonom</strong><p>„Ai ales operațiile potrivite și ai explicat clar. Încearcă să inventezi o problemă asemănătoare, schimbând datele.”</p></div>
+</div>
+</section>
+
+<section class="slide">
+<div class="kicker">Test rapid · Matematică</div><h2>Verifică-ți interpretarea</h2>
+<div class="task"><strong>Un elev scrie:</strong> „4 × 18 = 72. 72 − 23 = 49. Răspuns: 49 de cărți.” Nu rezolvă cerința de transfer și nu explică pașii.<p><strong>Care este cea mai potrivită concluzie?</strong></p>
+<button class="option" data-q="m1" data-a="a">A. Nivel avansat, pentru că toate calculele scrise sunt corecte.</button>
+<button class="option" data-q="m1" data-a="b">B. Există dovezi de rezolvare corectă a primelor cerințe, dar avem nevoie de probe suplimentare privind explicația și transferul.</button>
+<button class="option" data-q="m1" data-a="c">C. Nu a înțeles deloc problema.</button>
+<div class="feedback" id="fb-m1"></div>
+</div>
+<p class="muted">Alege un răspuns pentru feedback imediat.</p>
+</section>
+
+<section class="slide">
+<div class="kicker">02 · Limba română</div><h2>Ortograme în contexte</h2>
+<p class="lead">Clasa a III-a · s-a/sa, s-au/sau, l-a/la, i-a/ia.</p>
+<div class="task">
+<p><strong>Secvența A · Completează cu forma potrivită</strong></p>
+<ol><li>Maria ___ dus la bibliotecă. (s-a/sa)</li><li>Cartea ___ este pe masă. (s-a/sa)</li><li>Copiii ___ întors din excursie. (s-au/sau)</li><li>Vrei mere ___ pere? (s-au/sau)</li><li>Andrei ___ chemat pe colegul lui. (l-a/la)</li><li>Mergem ___ muzeu. (l-a/la)</li><li>Bunica ___ oferit o carte. (i-a/ia)</li><li>El ___ ghiozdanul și pleacă. (i-a/ia)</li></ol>
+</div>
+<div class="grid">
+<div class="card"><h3>Secvența B · Explică alegerea</h3><p>Alege două enunțuri și explică de ce se scrie forma respectivă. Ce rol are cuvântul în enunț?</p></div>
+<div class="card sage"><h3>Secvența C · Corectează textul</h3><p>„Maria sa grăbit. Copiii sau așezat în clasă. Învățătoarea la întrebat dacă ia adus caietul.”</p><p>Rescrie corect și justifică minimum două modificări.</p></div>
+</div>
+<div class="task">
+<p><strong>Secvența D · Scrie un text de 5–6 enunțuri</strong></p>
+<p>Scrie un text scurt despre o zi petrecută împreună cu familia sau cu prietenii. Folosește cel puțin câte un exemplu din fiecare pereche: <strong>s-a/sa, s-au/sau, l-a/la, i-a/ia</strong>. Subliniază ortogramele folosite și recitește textul pentru a verifica dacă ai ales forma potrivită.</p>
+</div>
+</section>
+
+<section class="slide">
+<div class="kicker">Ortograme · Cheie de răspuns</div><h2>Răspunsuri și justificări</h2>
+<table><tr><th>Enunț</th><th>Forma corectă</th><th>Explicații posibile</th></tr>
+<tr><td>Maria ___ dus</td><td><strong>s-a</strong></td><td>Sunt două cuvinte scurte care se rostesc împreună, într-o singură silabă, și se leagă prin cratimă. „A” ajută la arătarea unei acțiuni petrecute deja: s-a dus.</td></tr>
+<tr><td>Cartea ___</td><td><strong>sa</strong></td><td>Se scrie într-un singur cuvânt. Arată că este cartea lui sau a ei: cartea sa.</td></tr>
+<tr><td>Copiii ___ întors</td><td><strong>s-au</strong></td><td>Sunt două cuvinte scurte care se rostesc împreună, într-o singură silabă, și se leagă prin cratimă. „Au” ajută la arătarea unei acțiuni făcute deja de mai multe persoane: s-au întors.</td></tr>
+<tr><td>mere ___ pere</td><td><strong>sau</strong></td><td>Se scrie într-un singur cuvânt și arată o alegere. Îl putem înlocui cu „ori”: mere ori pere.</td></tr>
+<tr><td>Andrei ___ chemat</td><td><strong>l-a</strong></td><td>Sunt două cuvinte scurte care se rostesc împreună, într-o singură silabă, și se leagă prin cratimă. „L” ne arată despre cine vorbim, iar „a” ajută la arătarea unei acțiuni petrecute deja: l-a chemat.</td></tr>
+<tr><td>___ muzeu</td><td><strong>la</strong></td><td>Se scrie într-un singur cuvânt și arată locul sau direcția: mergem la muzeu.</td></tr>
+<tr><td>Bunica ___ oferit</td><td><strong>i-a</strong></td><td>Sunt două cuvinte scurte care se rostesc împreună, într-o singură silabă, și se leagă prin cratimă. „I” ne arată cui i s-a oferit ceva, iar „a” ajută la arătarea unei acțiuni petrecute deja.</td></tr>
+<tr><td>El ___ ghiozdanul</td><td><strong>ia</strong></td><td>Se scrie într-un singur cuvânt și arată acțiunea de a lua: el ia ghiozdanul.</td></tr></table>
+<div class="callout"><strong>Text corectat:</strong> „Maria s-a grăbit. Copiii s-au așezat în clasă. Învățătoarea l-a întrebat dacă i-a adus caietul.”</div>
+<div class="card sage"><h3>Exemplu de text pentru secvența D</h3>
+<p>„Duminică, Ana s-a trezit devreme. Mama sa i-a pregătit micul dejun. Apoi, Ana și fratele ei s-au dus în parc. Bunicul l-a chemat pe fratele ei la masă și i-a întrebat dacă vor mere sau pere. După masă, Ana ia o carte din rucsac și citește pe bancă.”</p>
+<p class="muted">În acest exemplu apar toate formele: s-a/sa, s-au/sau, l-a/la și i-a/ia.</p></div>
+</section>
+
+<section class="slide">
+<div class="kicker">Ortograme · Niveluri ilustrative</div><h2>Ce diferențiază performanța?</h2>
+<div class="grid three">
+<div class="card terra"><span class="pill">De bază</span><h3>Recunoaștere cu sprijin</h3><p>Alege corect unele forme în enunțuri familiare, dar se bazează pe intuiție și are dificultăți când trebuie să explice sau să corecteze un text.</p></div>
+<div class="card sage"><span class="pill">Consolidat</span><h3>Aplicare corectă</h3><p>Alege majoritatea formelor corecte în contexte variate și poate explica simplu câteva alegeri folosind sensul sau rolul gramatical.</p></div>
+<div class="card blue"><span class="pill">Avansat</span><h3>Justificare și revizuire</h3><p>Folosește corect toate formele în contexte noi, justifică alegerile și identifică autonom greșeli într-un text propriu sau dat.</p></div>
+</div>
+<h3>Ce urmărim în mod concret?</h3>
+<ul class="checklist"><li>Elevul citește enunțul pentru a înțelege sensul.</li><li>Distinge formele care se aud la fel, dar au roluri diferite.</li><li>Poate explica alegerea, nu doar numi varianta.</li><li>Transferă regula în redactare și revizuire.</li></ul>
+<h3>Secvența D – cum se diferențiază performanța în textul propriu?</h3>
+<table><tr><th>Nivel ilustrativ</th><th>Dovezi în textul de 5–6 enunțuri</th></tr>
+<tr><td class="level base">De bază</td><td>Scrie un text cu sprijin și folosește corect unele forme, dar omite perechi sau face confuzii frecvente. Are nevoie de întrebări pentru a reciti și corecta.</td></tr>
+<tr><td class="level mid">Consolidat</td><td>Scrie un text coerent de 5–6 enunțuri și folosește corect majoritatea formelor cerute. Identifică și corectează unele greșeli după recitire.</td></tr>
+<tr><td class="level high">Avansat</td><td>Integrează corect toate formele cerute, în contexte firești, și poate explica alegerile. Își revizuiește autonom textul și corectează eventualele confuzii.</td></tr></table>
+<h3>Feedback formativ – exemple</h3>
+<div class="grid">
+<div class="card sage"><strong>Când alege corect, dar nu poate explica</strong><p>„Ai ales forma potrivită. Acum spune-mi ce înseamnă enunțul și cum te ajută sensul să alegi scrierea.”</p></div>
+<div class="card"><strong>Când confundă s-a și sa</strong><p>„Citește propoziția și întreabă-te: este vorba despre o acțiune care s-a petrecut sau despre ceva care aparține cuiva?”</p></div>
+<div class="card blue"><strong>Când folosește bine ortogramele în text</strong><p>„Ai folosit formele în enunțuri potrivite. Recitește textul și verifică dacă poți explica de ce ai ales fiecare scriere.”</p></div>
+</div>
+</section>
+
+<section class="slide">
+<div class="kicker">Test rapid · Ortograme</div><h2>Care răspuns oferă o dovadă mai puternică?</h2>
+<div class="task"><strong>Enunț:</strong> „Bunica ___ spus o poveste.” (i-a/ia)<p>Elevul alege „i-a” și explică: „Bunica i-a spus lui ceva; «ia» ar însemna că ia/primește un obiect.” Ce evidențiază acest răspuns?</p>
+<button class="option" data-q="o1" data-a="a">A. Doar memorarea vizuală a formei corecte.</button>
+<button class="option" data-q="o1" data-a="b">B. Alegerea în context și justificarea prin sens/funcție.</button>
+<button class="option" data-q="o1" data-a="c">C. O greșeală, deoarece „ia” este întotdeauna corect.</button>
+<div class="feedback" id="fb-o1"></div></div>
+<div class="callout">Pentru o evaluare echilibrată, combinăm completarea, explicarea și corectarea unui text. O singură fișă de alegere multiplă nu surprinde întreaga competență.</div>
+</section>
+
+<section class="slide">
+<div class="kicker">03 · Comunicare în limba română · clasa I</div><h2>De la sunet la litera de mână: <span class="accent">m</span></h2>
+<p class="lead">Exemplu de evaluare a învățării scrisului de mână, pornind de la analiza sunetului prin metoda FAS și de la schema grafică a cuvântului.</p>
+<div class="task">
+<p><strong>Contextul lecției</strong></p>
+<p>Litera vizată: <strong>m mic de mână</strong>. Înainte de trasarea literei, elevii identifică și analizează sunetul <strong>[m]</strong> în cuvinte cunoscute, apoi reprezintă grafic sunetele și silabele.</p>
+</div>
+<div class="grid three">
+<div class="card terra"><div class="big-number">1</div><h3>Sunetul</h3><p>Ascultă, pronunță și identifică [m] în cuvinte precum „masă”, „mama”, „ramă”.</p></div>
+<div class="card sage"><div class="big-number">2</div><h3>Schema grafică</h3><p>Desparte oral în silabe și reprezintă fiecare sunet printr-un semn/căsuță.</p></div>
+<div class="card blue"><div class="big-number">3</div><h3>Litera</h3><p>Asociază sunetul [m] cu litera m și observă modelul literei mici de mână.</p></div>
+</div>
+<div class="callout"><strong>Ordinea didactică:</strong> auzim și analizăm sunetul → construim schema grafică → asociem sunetul cu litera → observăm mișcarea de scriere → trasăm litera.</div>
+</section>
+
+<section class="slide">
+<div class="kicker">Clasa I · Analiza fonetică și schema grafică</div><h2>Înainte să scriem, ascultăm și analizăm</h2>
+<div class="grid">
+<div class="card"><h3>Exemplu: „masă”</h3>
+<ul><li>Pronunțăm rar cuvântul: ma-să.</li><li>Identificăm două silabe: ma / să.</li><li>Ascultăm sunetele în ordine: [m] – [a] – [s] – [ă].</li><li>Observăm că [m] se aude la începutul cuvântului.</li></ul>
+<div class="mathline">[m] – [a] – [s] – [ă]</div>
+<div class="visual"><div class="bar" style="height:62px"><span>[m]</span></div><div class="bar" style="height:62px"><span>[a]</span></div><div class="bar" style="height:62px"><span>[s]</span></div><div class="bar" style="height:62px"><span>[ă]</span></div></div>
+</div>
+<div class="card sage"><h3>Ce poate spune elevul?</h3>
+<ul><li>„Aud [m] la începutul cuvântului masă.”</li><li>„Cuvântul are două silabe: ma-să.”</li><li>„În prima silabă aud [m] și [a].”</li><li>„Sunetului [m] îi corespunde litera m.”</li></ul>
+<p class="muted">Schema poate fi realizată cu liniuțe, cercuri sau căsuțe, conform convenției folosite la clasă.</p></div>
+</div>
+<h3>De la sunet la grafem</h3>
+<p>Profesorul prezintă litera mică de mână <strong>m</strong>, o compară cu forma de tipar și conduce observarea traseului: punct de pornire, direcția mișcării, numărul de elemente și așezarea pe liniatură.</p>
+</section>
+
+<section class="slide">
+<div class="kicker">Clasa I · Sarcina de evaluare</div><h2>Scrierea literei mici de mână „m”</h2>
+<div class="task">
+<p><strong>Cerință pentru elevi</strong></p>
+<ol><li>Spune cuvântul „masă” și identifică sunetul [m].</li><li>Arată în schema grafică locul sunetului [m].</li><li>Privește modelul literei mici de mână „m” și explică de unde începi și în ce direcție continui.</li><li>Trasează litera „m” de trei ori peste model, apoi scrie-o de cinci ori independent, respectând liniatura.</li><li>Scrie silaba „ma” și cuvântul „mama”, apoi recitește ceea ce ai scris.</li></ol>
+</div>
+<div class="grid three">
+<div class="card"><h3>Sunet și identificare</h3><p>Recunoaște și localizează sunetul [m] în cuvânt.</p></div>
+<div class="card sage"><h3>Asociere</h3><p>Leagă sunetul [m] de litera corespunzătoare.</p></div>
+<div class="card blue"><h3>Execuție grafică</h3><p>Trasează litera lizibil, corect orientată și așezată pe rând.</p></div>
+</div>
+</section>
+
+<section class="slide">
+<div class="kicker">Clasa I · Interpretarea performanței</div><h2>Trei profiluri de răspuns</h2>
+<table><tr><th>Nivel ilustrativ</th><th>Dovezi observabile</th><th>Ce urmărim mai departe</th></tr>
+<tr><td class="level base">De bază</td><td>Identifică sunetul [m] în cuvinte familiare cu sprijin. Are nevoie de ghidaj pentru schema grafică și pentru pornirea/continuarea traseului. Litera poate fi inegală sau așezată incorect pe rând.</td><td>Consolidarea identificării sunetului, a direcției mișcării și a coordonării grafice.</td></tr>
+<tr><td class="level mid">Consolidat</td><td>Identifică [m] și locul lui în cuvânt, realizează schema după model și scrie litera recognoscibil, cu formă și orientare adecvate. Poate avea mici variații de mărime sau așezare.</td><td>Stabilizarea dimensiunii, a ritmului și a legăturii dintre litere.</td></tr>
+<tr><td class="level high">Avansat</td><td>Analizează autonom cuvântul, identifică sunetul și îl reprezintă corect. Scrie litera cursiv, lizibil și constant, respectă liniatura și o folosește corect în silabe/cuvinte.</td><td>Transferul în cuvinte noi și menținerea lizibilității în scriere continuă.</td></tr></table>
+<div class="callout">Nu evaluăm doar aspectul frumos al literei. Observăm întregul parcurs: analiza sunetului, schema grafică, asocierea sunet–literă și execuția scrierii.</div>
+</section>
+
+<section class="slide">
+<div class="kicker">Clasa I · Feedback formativ</div><h2>Feedback care arată următorul pas</h2>
+<div class="grid">
+<div class="card terra"><strong>Când elevul identifică greu sunetul</strong><p>„Spune cuvântul încet, pe bucăți. Ce sunet auzi chiar la începutul cuvântului «masă»? Hai să-l ascultăm din nou.”</p></div>
+<div class="card sage"><strong>Când schema grafică este incompletă</strong><p>„Ai găsit prima silabă. Rostim din nou cuvântul și așezăm câte un semn pentru fiecare sunet pe care îl auzim.”</p></div>
+<div class="card blue"><strong>Când litera pornește din locul greșit</strong><p>„Privește modelul. Așază creionul în punctul de pornire și urmărește traseul cu degetul înainte să scrii.”</p></div>
+<div class="card"><strong>Când forma este corectă, dar neuniformă</strong><p>„Litera se recunoaște și ai respectat traseul. Încearcă să păstrezi aceeași înălțime pentru toate cele cinci litere.”</p></div>
+<div class="card sage"><strong>Când elevul scrie autonom și lizibil</strong><p>„Ai analizat corect sunetul și ai scris litera clar, pe rând. Acum folosește-o într-un cuvânt nou, pe care îl alegi tu.”</p></div>
+</div>
+</section>
+
+<section class="slide">
+<div class="kicker">Test rapid · Clasa I</div><h2>Ce evaluăm înainte de trasarea literei?</h2>
+<div class="task"><p>Un elev trasează frumos litera „m”, dar nu reușește să identifice sunetul [m] în cuvântul „masă” și nu poate realiza schema grafică. Ce concluzie este cea mai potrivită?</p>
+<button class="option" data-q="l1" data-a="a">A. A demonstrat integral competența, pentru că litera arată frumos.</button>
+<button class="option" data-q="l1" data-a="b">B. A demonstrat o abilitate grafică, dar trebuie observate separat analiza sunetului și realizarea schemei înainte de a concluziona asupra întregului parcurs.</button>
+<button class="option" data-q="l1" data-a="c">C. Nu are nicio achiziție, deoarece a greșit analiza sunetului.</button>
+<div class="feedback" id="fb-l1"></div></div>
+</section>
+
+<section class="slide">
+<div class="kicker">04 · Limba română · clasa a III-a</div><h2>Compunere: „O întâmplare neașteptată”</h2>
+<p class="lead">Clasa a III-a · Redactarea unui text narativ cu succesiune logică și detalii relevante.</p>
+<div class="task">
+<p><strong>Cerință pentru elevi</strong></p>
+<p>Scrie o compunere cu titlul <strong>„O întâmplare neașteptată”</strong>. Imaginează-ți că te afli în parc și descoperi ceva ce nu te așteptai să găsești.</p>
+<p>În compunerea ta:</p>
+<ul><li>prezintă locul și personajele;</li><li>povestește ce s-a întâmplat, în ordinea desfășurării;</li><li>arată ce anume a fost neașteptat;</li><li>încheie povestirea și spune cum te-ai simțit;</li><li>alege un titlu potrivit și recitește textul.</li></ul>
+</div>
+<div class="grid three">
+<div class="card"><h3>Început</h3><p>Unde? Când? Cu cine?</p></div>
+<div class="card sage"><h3>Cuprins</h3><p>Ce s-a întâmplat? Care a fost surpriza?</p></div>
+<div class="card blue"><h3>Încheiere</h3><p>Cum s-a terminat? Ce ai simțit?</p></div>
+</div>
+</section>
+
+<section class="slide">
+<div class="kicker">Compunere · Ce evaluăm?</div><h2>Rubrică de analiză a textului</h2>
+<table><tr><th>Criteriu</th><th>Dovezi urmărite</th><th>Întrebări pentru profesor</th></tr>
+<tr><td><strong>Respectarea cerinței</strong></td><td>Textul prezintă o întâmplare neașteptată în parc.</td><td>A răspuns elevul temei?</td></tr>
+<tr><td><strong>Structură</strong></td><td>Început, cuprins, încheiere recognoscibile.</td><td>Se poate urmări firul povestirii?</td></tr>
+<tr><td><strong>Coerență și succesiune</strong></td><td>Evenimentele sunt legate logic și ordonate.</td><td>Înțelegem ce s-a întâmplat și de ce?</td></tr>
+<tr><td><strong>Dezvoltarea ideilor</strong></td><td>Detalii relevante, reacții, descrieri sau dialog.</td><td>Este întâmplarea suficient dezvoltată?</td></tr>
+<tr><td><strong>Vocabular</strong></td><td>Cuvinte potrivite și expresive, fără repetiții excesive.</td><td>Formulările susțin povestirea?</td></tr>
+<tr><td><strong>Corectitudine</strong></td><td>Ortografie, punctuație, acorduri și construcții clare.</td><td>Greșelile afectează înțelegerea?</td></tr>
+<tr><td><strong>Revizuire și autonomie</strong></td><td>Recitește, corectează, îmbunătățește textul.</td><td>Ce poate corecta independent?</td></tr></table>
+</section>
+
+<section class="slide">
+<div class="kicker">Compunere · Niveluri ilustrative</div><h2>Trei exemple de performanță</h2>
+<div class="grid">
+<div class="card terra"><span class="pill">De bază</span><h3>Text scurt, sprijinit</h3><p>Elevul relatează câteva evenimente, dar succesiunea poate fi neclară. Începutul sau încheierea lipsesc ori sunt foarte sumare. Apar repetiții și greșeli; are nevoie de întrebări de sprijin pentru dezvoltarea ideilor.</p><p><strong>Exemplu de dovadă:</strong> „Am fost în parc. Am văzut un cățel. L-am dus la doamna.”</p></div>
+<div class="card sage"><span class="pill">Consolidat</span><h3>Povestire coerentă</h3><p>Textul respectă tema, are o structură recognoscibilă și evenimente ordonate. Include detalii relevante și vocabular potrivit. Pot apărea greșeli punctuale, fără să afecteze înțelegerea.</p><p><strong>Dovadă:</strong> explică unde a găsit cățelul, ce a făcut și cum s-a încheiat întâmplarea.</p></div>
+<div class="card blue"><span class="pill">Avansat</span><h3>Text dezvoltat și revizuit</h3><p>Elevul construiește o povestire expresivă, cu detalii, reacții și legături logice. Folosește vocabular variat, punctuație adecvată și își revizuiește autonom textul.</p><p><strong>Dovadă:</strong> surpriza este construită treptat, iar finalul închide firesc povestirea.</p></div>
+</div>
+<div class="callout">Mostrele sunt descrieri orientative ale performanței, nu texte-model obligatorii. Nu evaluăm creativitatea după gustul personal, ci prin raportare la cerință și la dovezi observabile.</div>
+</section>
+
+<section class="slide">
+<div class="kicker">Compunere · Diagnostic și feedback</div><h2>Cum aflăm ce știe elevul să facă?</h2>
+<div class="grid">
+<div class="card"><h3>Înainte de redactare</h3><ul><li>Poate formula oral ideea întâmplării?</li><li>Poate identifica începutul, momentul neașteptat și finalul?</li><li>Poate nota 3–4 idei într-un plan simplu?</li></ul></div>
+<div class="card blue"><h3>După redactare</h3><ul><li>Poate identifica propoziția care anunță surpriza?</li><li>Poate ordona evenimentele?</li><li>Poate înlocui o repetiție?</li><li>Poate corecta independent o greșeală?</li></ul></div>
+</div>
+<h3>Exemple de feedback formativ</h3>
+<table><tr><th>Ce observ</th><th>Feedback orientat spre pasul următor</th></tr>
+<tr><td>Idee interesantă, text prea scurt</td><td>„Ai ales o întâmplare interesantă. Adaugă două detalii: ce ai observat și cum ai reacționat.”</td></tr>
+<tr><td>Fir logic neclar</td><td>„Numerotează evenimentele în ordinea în care s-au petrecut, apoi rescrie legăturile dintre ele.”</td></tr>
+<tr><td>Multe repetiții</td><td>„Alege două cuvinte pe care le-ai repetat și caută înlocuitori potriviți.”</td></tr>
+<tr><td>Greșeli de scriere</td><td>„Recitește fiecare propoziție și verifică majuscula, semnele de punctuație și cuvintele subliniate.”</td></tr></table>
+</section>
+
+<section class="slide">
+<div class="kicker">Test rapid · Compunere</div><h2>Ce dovadă indică o performanță mai complexă?</h2>
+<div class="task"><p>Un elev scrie o compunere cu început, cuprins și încheiere. Evenimentele sunt în ordine, dar textul conține multe repetiții. După ce recitește, înlocuiește singur câteva repetiții și corectează două greșeli.</p>
+<button class="option" data-q="c1" data-a="a">A. Nu există dovadă de competență, fiindcă textul are greșeli.</button>
+<button class="option" data-q="c1" data-a="b">B. Avem dovezi privind structura și coerența, dar și capacitatea de revizuire autonomă; vocabularul și corectitudinea rămân aspecte de consolidat.</button>
+<button class="option" data-q="c1" data-a="c">C. Este automat nivel avansat, pentru că a corectat două greșeli.</button>
+<div class="feedback" id="fb-c1"></div></div>
+</section>
+
+<section class="slide">
+<div class="kicker">Calibrare între profesori</div><h2>De la impresii la criterii comune</h2>
+<p class="lead">Aceeași lucrare poate fi citită diferit. Calibrarea ne ajută să explicăm încadrarea prin dovezi, nu prin impresii generale.</p>
+<div class="grid">
+<div class="card"><h3>Protocol în 5 pași</h3><ol><li>Fiecare profesor analizează individual lucrarea.</li><li>Notează dovezi concrete, fără să atribuie imediat un nivel global.</li><li>Compară observațiile cu descriptorii standardului.</li><li>Discută diferențele și identifică dovezile decisive.</li><li>Formulează o concluzie comună și un pas următor pentru elev.</li></ol></div>
+<div class="card sage"><h3>Întrebări de calibrare</h3><ul><li>Ce anume din lucrare susține nivelul ales?</li><li>Ce descriptor folosim ca reper?</li><li>Ce nu putem concluziona din această singură sarcină?</li><li>Ce probă suplimentară ar clarifica nivelul?</li><li>Ce feedback îl ajută pe elev să progreseze?</li></ul></div>
+</div>
+<div class="callout"><strong>Regulă:</strong> nivelul descrie performanța demonstrată pentru un anumit standard, într-un anumit context; nu este o etichetă permanentă a copilului.</div>
+</section>
+
+<section class="slide">
+<div class="kicker">Atelier · Lucru în echipe</div><h2>Exercițiu de calibrare – 15 minute</h2>
+<div class="grid three">
+<div class="card terra"><div class="big-number">3′</div><h3>Lectură individuală</h3><p>Marcați dovezile din lucrare și notați întrebările.</p></div>
+<div class="card sage"><div class="big-number">7′</div><h3>Discuție în echipă</h3><p>Comparați nivelurile propuse și justificați cu descriptorul.</p></div>
+<div class="card blue"><div class="big-number">5′</div><h3>Concluzie comună</h3><p>Formulați încadrarea, argumentele și feedbackul.</p></div>
+</div>
+<h3>Fișă de notare comună</h3>
+<table><tr><th>Întrebare</th><th>Notițe</th></tr><tr><td>Ce a realizat elevul independent?</td><td>....................................................................</td></tr><tr><td>Ce dovezi susțin nivelul?</td><td>....................................................................</td></tr><tr><td>Ce descriptor este relevant?</td><td>....................................................................</td></tr><tr><td>Ce informație ne lipsește?</td><td>....................................................................</td></tr><tr><td>Care este următorul pas de învățare?</td><td>....................................................................</td></tr></table>
+</section>
+
+<section class="slide">
+<div class="kicker">Sinteză</div><h2>Trei discipline de privire profesională</h2>
+<div class="grid">
+<div class="card terra"><h3>La matematică</h3><p>Privește dincolo de rezultat: strategie, reprezentare, justificare și transfer.</p></div>
+<div class="card sage"><h3>La ortograme</h3><p>Privește dincolo de alegere: sens, rostire, justificare și revizuire.</p></div>
+<div class="card blue"><h3>La compunere</h3><p>Privește dincolo de impresia generală: structură, coerență, dezvoltare, limbaj și autonomie.</p></div>
+<div class="card"><h3>La scrierea literei de mână</h3><p>Privește întregul proces: identificarea sunetului, schema grafică, asocierea sunet–literă, traseul corect și scrierea lizibilă.</p></div>
+</div>
+<div class="rule"></div>
+<h2>Întrebarea de încheiere</h2>
+<p class="lead">„Ce dovadă concretă din lucrarea elevului mă face să aleg acest nivel și ce pas de învățare îi recomand mai departe?”</p>
+<p class="eyebrow">Material de lucru pentru discuție profesională. Exemplele și nivelurile sunt ilustrative și trebuie corelate cu descriptorii oficiali aplicabili.</p>
+</section>
+</main>
+<nav class="nav" aria-label="Navigare prezentare">
+<button id="prev" aria-label="Slide anterior">← Înapoi</button>
+<div class="progress"><span id="bar"></span></div>
+<div class="count" id="count">1 / 16</div>
+<button id="next" class="primary" aria-label="Slide următor">Înainte →</button>
+</nav>
+<script>
+const slides=[...document.querySelectorAll('.slide')];let current=0;
+function show(i){current=Math.max(0,Math.min(slides.length-1,i));slides.forEach((s,n)=>s.classList.toggle('active',n===current));document.getElementById('count').textContent=(current+1)+' / '+slides.length;document.getElementById('bar').style.width=((current+1)/slides.length*100)+'%';document.getElementById('prev').disabled=current===0;document.getElementById('next').disabled=current===slides.length-1;window.scrollTo({top:0,behavior:'smooth'});}
+document.getElementById('prev').addEventListener('click',()=>show(current-1));document.getElementById('next').addEventListener('click',()=>show(current+1));
+document.addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key==='PageDown')show(current+1);if(e.key==='ArrowLeft'||e.key==='PageUp')show(current-1);});
+document.querySelectorAll('.option').forEach(btn=>btn.addEventListener('click',()=>{const q=btn.dataset.q,answer=btn.dataset.a;const group=[...document.querySelectorAll('.option[data-q="'+q+'"]')];group.forEach(b=>{b.classList.remove('correct','wrong');b.disabled=true;if(b.dataset.a===answer)b.classList.add('correct')});const key={m1:'b',o1:'b',c1:'b',l1:'b'}[q];const fb=document.getElementById('fb-'+q);if(answer===key){fb.textContent='Corect! Ai formulat o concluzie bazată pe dovezi și ai evitat o etichetare pripită.';fb.style.color='#557b69'}else{btn.classList.add('wrong');fb.textContent='Mai încearcă o dată: caută răspunsul care diferențiază ce este demonstrat de ceea ce încă trebuie verificat.';fb.style.color='#a45f49';group.forEach(b=>b.disabled=false);}}));
+show(0);
+</script>
+</body></html>
